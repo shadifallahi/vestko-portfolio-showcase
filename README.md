@@ -29,6 +29,16 @@ During my work as a Full Stack Developer, I contributed to the development of th
 ## Website
 
 [https://www.vestko.com/](https://www.vestko.com/)
+## Screenshots
+
+### Homepage
+![Vestko Homepage](homepage.png)
+
+### Wardrobe
+![Vestko Wardrobe](homepage1.png)
+
+
+
 
 ---
 
